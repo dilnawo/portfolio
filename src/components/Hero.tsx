@@ -92,7 +92,7 @@ const Hero = () => {
 
           <div className="mt-9 flex gap-5">
             <a
-              href="https://github.com/"
+              href="https://github.com/dilnawo"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
@@ -103,7 +103,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="https://linkedin.com/"
+             href="https://www.linkedin.com/in/dilki-nawodya-7b6452358/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
@@ -114,7 +114,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="mailto:your-email@example.com"
+              href="mailto:dilkinawodya103@gmail.com"
               aria-label="Email"
               className="rounded-full border border-purple-400/30
               p-3 text-purple-300 transition hover:bg-purple-600"
